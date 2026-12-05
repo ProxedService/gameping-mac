@@ -221,6 +221,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let login = item(L("Запускать при входе в систему", "Launch at login"), #selector(toggleLogin))
         login.state = FileManager.default.fileExists(atPath: agentPath) ? .on : .off
         menu.addItem(login)
+        menu.addItem(.separator())
+        menu.addItem(item(L("Другие программы PROXED SERVICE…", "More apps by PROXED SERVICE…"), #selector(openMoreApps)))
         menu.addItem(item(L("Выход (AWDL включится)", "Quit (AWDL turns back on)"), #selector(quit), key: "q"))
     }
 
@@ -303,6 +305,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         a.informativeText = L("Чтобы выключать AWDL без пароля, откройте Терминал, вставьте команду (она уже скопирована) и нажмите Enter. Терминал попросит пароль от Мака.", "To turn AWDL off without a password, open Terminal, paste the command (it is already copied) and press Enter. Terminal will ask for your Mac password.") + "\n\n\(cmd)"
         a.addButton(withTitle: L("Понятно", "OK"))
         a.runModal()
+    }
+
+    @objc func openMoreApps() {
+        if let url = URL(string: "https://github.com/ProxedService") { NSWorkspace.shared.open(url) }
     }
 
     @objc func quit() { NSApp.terminate(nil) }

@@ -1,0 +1,13 @@
+# Публикуем только нужное / publish only what is needed
+*
+!.gitignore
+!README.md
+!README.en.md
+!LICENSE
+!main.swift
+!build.sh
+!install-permission.sh
+!icon/
+!icon/GamePing.icns
+!icon/icon_1024.png
+!icon/tank-menubar.png

@@ -3,7 +3,7 @@
 # Builds GamePing.app (Apple Silicon + Intel). With --install copies it to /Applications.
 set -euo pipefail
 cd "$(dirname "$0")"
-VERSION=1.0.1
+VERSION=1.0.0
 APP=build/GamePing.app
 rm -rf build && mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 for arch in arm64 x86_64; do

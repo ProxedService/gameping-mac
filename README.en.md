@@ -47,4 +47,17 @@ All the code is in one file, `main.swift`.
 
 ## License
 
-MIT. Made by [PROXED SERVICE](https://github.com/ProxedService).
+MIT.
+
+---
+
+## More from PROXED SERVICE
+
+Found it useful? Give it a ⭐ so others can find it too. We also make:
+
+- ⛊ **PROXED FREEDOM** — internet without borders: messengers, video and websites just work on your phone, computer and TV. [Bot](https://t.me/proxed_vpn_bot) · [Website](https://web.hotcloud.space)
+- 🪼 **TELEGRAM PROXY** — Telegram opens again and works fast, one tap to connect. [Bot](https://t.me/proxed_service_bot) · [Website](https://tgpanel.hotcloud.space)
+- 🖥 **PROXED CLEAN TV** — removes ads from Android TV and Google TV. [Website](https://cleantv.hotcloud.space)
+- 🆓 **[Zapret2Mac](https://github.com/ProxedService/zapret2-mac)** — another free Mac app.
+
+All projects: [github.com/ProxedService](https://github.com/ProxedService)

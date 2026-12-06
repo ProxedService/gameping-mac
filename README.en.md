@@ -8,7 +8,7 @@ A free macOS menu bar app that removes ping spikes in online games (for example,
 
 **Why ping spikes.** Macs run AWDL (Apple Wireless Direct Link, the wireless link behind AirDrop, Handoff and Sidecar). About every half second it briefly retunes Wi-Fi, and your in-game ping jumps by 30–100 ms. GamePing **automatically** turns AWDL off when you start a game and back on when the game closes. No clicking needed.
 
-**macOS 13 or later, Apple Silicon and Intel.**
+**Mac only:** macOS 13 or later, Apple Silicon and Intel. It does not run on Windows and is not needed there: Windows has no AWDL, so it has no such ping spikes.
 
 ## Installation
 

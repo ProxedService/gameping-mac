@@ -2,86 +2,86 @@
 
 # GamePing
 
-**Русский** · [English](README.en.md)
+**English** · [🇷🇺 Русский](README.ru.md)
 
-> Free macOS menu bar app that removes ping spikes in online games by turning off AWDL (AirDrop) while you play. [Read in English →](README.en.md)
+> 🇷🇺 **Описание на русском языке: [README.ru.md](README.ru.md)**
 
-Бесплатная программа для Mac, которая убирает скачки пинга в онлайн-играх (например, Tanks Blitz).
+A free macOS menu bar app that removes ping spikes in online games (for example, Tanks Blitz).
 
-**Почему пинг скачет.** На Mac работает AWDL (беспроводная связь для AirDrop, Handoff и «Коляски»). Каждые полсекунды он на мгновение перестраивает Wi-Fi, и в игре пинг прыгает на 30–100 мс. GamePing **сам** выключает AWDL, когда вы запускаете игру, и сам включает обратно, когда игра закрыта. Нажимать ничего не нужно.
+**Why ping spikes.** Macs run AWDL (Apple Wireless Direct Link, the wireless link behind AirDrop, Handoff and Sidecar). About every half second it briefly retunes Wi-Fi, and your in-game ping jumps by 30–100 ms. GamePing **automatically** turns AWDL off when you start a game and back on when the game closes. No clicking needed.
 
-**Только для Mac:** macOS 13 и новее, Apple Silicon и Intel. На Windows программа не работает и не нужна: там нет AWDL, и таких скачков пинга нет.
+**Mac only:** macOS 13 or later, Apple Silicon and Intel. It does not run on Windows and is not needed there: Windows has no AWDL, so it has no such ping spikes.
 
-## Установка
+## Installation
 
-1. Скачайте `GamePing-macOS-universal.zip` из [последнего выпуска](../../releases/latest).
-2. Распакуйте и перенесите `GamePing.app` в папку «Программы».
-3. Первый запуск: правый клик по приложению → «Открыть» → «Открыть».
-   Если macOS не даёт: «Системные настройки» → «Конфиденциальность и безопасность» → «Всё равно открыть».
-4. В верхней строке появится танк. Нажмите его → «Нужна разовая настройка…». Команда скопируется сама: вставьте её в Терминал, нажмите Enter и введите пароль от Mac. Это нужно один раз.
+1. Download `GamePing-macOS-universal.zip` from the [latest release](../../releases/latest).
+2. Unzip it and move `GamePing.app` to the Applications folder.
+3. First launch: right-click the app → Open → Open.
+   If macOS blocks it: System Settings → Privacy & Security → Open Anyway.
+4. A tank icon appears in the menu bar. Click it → "One-time setup needed…". The command is copied for you: paste it into Terminal, press Enter and type your Mac password. You only do this once.
 
-## Как это работает
+## How it works
 
-**Всё происходит само — включать и выключать ничего не нужно.** Один раз настроили, дальше GamePing просто сидит в верхней строке.
+**Everything is automatic — you never need to turn anything on or off.** Set it up once, and GamePing just sits in the menu bar.
 
-1. GamePing следит, какие программы запущены на Mac.
-2. Как только вы открыли игру из списка (Tanks Blitz уже там), он выключает AWDL. Танк в строке меню становится **зелёным** — можно играть.
-3. Пока игра открыта, GamePing каждые 2 секунды проверяет AWDL. macOS иногда включает его обратно сама (например, когда рядом iPhone), и GamePing сразу снова его выключает.
-4. Закрыли игру — GamePing включает AWDL обратно. Танк становится **серым**, AirDrop и Handoff снова работают.
-5. Если AWDL был выключен не GamePing, а кем-то ещё, после игры он всё равно вернётся во включённое состояние — Mac не останется «сломанным».
+1. GamePing watches which apps are running on your Mac.
+2. As soon as you open a game from the list (Tanks Blitz is already there), it turns AWDL off. The tank in the menu bar turns **green** — ready to play.
+3. While the game is open, GamePing checks AWDL every 2 seconds. macOS sometimes turns it back on by itself (for example, when an iPhone is nearby), and GamePing immediately turns it off again.
+4. Close the game and GamePing turns AWDL back on. The tank turns **grey**, and AirDrop and Handoff work again.
+5. Even if AWDL was turned off by something other than GamePing, it is turned back on after the game, so your Mac is never left "broken".
 
-**Чтобы вообще не думать о программе**, включите в её меню «Запускать при входе в систему». Тогда GamePing стартует сам при каждом включении Mac и будет срабатывать на каждую игру.
+**To forget about the app completely**, enable "Launch at login" in its menu. GamePing will then start with your Mac and react to every game.
 
-## Меню
+## Menu
 
-| Пункт | Что делает |
+| Item | What it does |
 |---|---|
-| Строка сверху | Состояние сейчас: «AWDL выключен — игровой режим» или «AWDL включён — AirDrop работает». Если запущена игра из списка — её название |
-| Нужна разовая настройка… | Появляется, пока нет разрешения. Копирует команду для Терминала (см. «Установка», шаг 4) |
-| Выключить AWDL / Включить AWDL | Ручной режим: AWDL выключен всё время, даже без игры, пока вы не нажмёте «Включить AWDL». Обычно не нужен |
-| Выключать автоматически, пока запущено | Список игр. Наведите на игру → «Убрать из списка» |
-| Добавить приложение… | Выбрать игру в папке «Программы» (можно несколько сразу) |
-| Добавить из запущенных | Добавить игру, которая уже открыта, — удобно, если не знаете, где она лежит |
-| Запускать при входе в систему | GamePing стартует сам после включения Mac |
-| Другие программы PROXED SERVICE… | Открывает страницу с другими нашими программами и сервисами |
-| Выход (AWDL включится) | Закрыть программу. Если AWDL выключал GamePing, он включится обратно |
+| Top line | Current state: "AWDL is off — game mode" or "AWDL is on — AirDrop works". If a listed game is running, its name is shown |
+| One-time setup needed… | Shown until the permission is set up. Copies the Terminal command (see Installation, step 4) |
+| Turn AWDL off / Turn AWDL on | Manual mode: AWDL stays off all the time, even without a game, until you click "Turn AWDL on". Usually not needed |
+| Turn off automatically while running | Your game list. Hover a game → "Remove from list" |
+| Add app… | Pick a game in the Applications folder (several at once is fine) |
+| Add from running apps | Add a game that is already open — handy if you don't know where it is installed |
+| Launch at login | Start GamePing automatically when your Mac starts |
+| More apps by PROXED SERVICE… | Opens a page with our other apps and services |
+| Quit (AWDL turns back on) | Close the app. If GamePing turned AWDL off, it turns it back on |
 
-## Что нужно знать
+## Good to know
 
-- Пока AWDL выключен, не работают AirDrop, Handoff, «Коляска» и повтор экрана на Apple TV. Интернет и Wi-Fi работают как обычно.
-- GamePing не ускоряет интернет и не меняет сервер игры. Он убирает только скачки, которые даёт сам Mac. Если пинг высокий постоянно, дело в Wi-Fi или провайдере: попробуйте сеть 5 ГГц или кабель.
-- Подходит для любой онлайн-игры, не только для Tanks Blitz: добавьте её в список.
+- While AWDL is off, AirDrop, Handoff, Sidecar and AirPlay screen mirroring do not work. Internet and Wi-Fi work as usual.
+- GamePing does not speed up your internet or change the game server. It only removes spikes caused by the Mac itself. If your ping is high all the time, the cause is Wi-Fi or your ISP: try a 5 GHz network or a cable.
+- Works with any online game, not just Tanks Blitz: add it to the list.
 
-## Безопасность
+## Security
 
-- Программа не ходит в интернет и ничего не собирает.
-- Разовая настройка добавляет файл `/etc/sudoers.d/gameping-awdl`. Он разрешает ровно две команды без пароля: `ifconfig awdl0 down` и `ifconfig awdl0 up`. Больше ничего.
-- Удалить разрешение: `sudo rm /etc/sudoers.d/gameping-awdl`.
+- The app makes no network connections and collects nothing.
+- The one-time setup adds `/etc/sudoers.d/gameping-awdl`. It allows exactly two commands without a password: `ifconfig awdl0 down` and `ifconfig awdl0 up`. Nothing else.
+- To remove the permission: `sudo rm /etc/sudoers.d/gameping-awdl`.
 
-## Сборка из исходников
+## Building from source
 
-Нужны Xcode Command Line Tools.
+Requires Xcode Command Line Tools.
 
 ```bash
-./build.sh            # собрать build/GamePing.app
-./build.sh --install  # собрать и поставить в /Applications
+./build.sh            # build build/GamePing.app
+./build.sh --install  # build and install to /Applications
 ```
 
-Весь код — один файл `main.swift`.
+All the code is in one file, `main.swift`.
 
-## Лицензия
+## License
 
 MIT.
 
 ---
 
-## Другие проекты PROXED SERVICE
+## More from PROXED SERVICE
 
-Пригодилась программа? Поставьте ⭐ — так её найдут другие. А ещё у нас есть:
+Found it useful? Give it a ⭐ so others can find it too. We also make:
 
-- ⛊ **PROXED FREEDOM** — интернет без границ: мессенджеры, видео и сайты работают как надо на телефоне, компьютере и ТВ. [Бот](https://t.me/proxed_vpn_bot) · [Сайт](https://web.hotcloud.space)
-- 🪼 **TELEGRAM PROXY** — Telegram снова открывается и работает быстро, подключение в одно нажатие. [Бот](https://t.me/proxed_service_bot) · [Сайт](https://tgpanel.hotcloud.space)
-- 🖥 **PROXED CLEAN TV** — убирает рекламу с телевизора Android TV и Google TV. [Сайт](https://cleantv.hotcloud.space)
-- 🆓 **[Zapret2Mac](https://github.com/ProxedService/zapret2-mac)** — ещё одна бесплатная программа для Mac.
+- ⛊ **PROXED FREEDOM** — internet without borders: messengers, video and websites just work on your phone, computer and TV. [Bot](https://t.me/proxed_vpn_bot) · [Website](https://web.hotcloud.space)
+- 🪼 **TELEGRAM PROXY** — Telegram opens again and works fast, one tap to connect. [Bot](https://t.me/proxed_service_bot) · [Website](https://tgpanel.hotcloud.space)
+- 🖥 **PROXED CLEAN TV** — removes ads from Android TV and Google TV. [Website](https://cleantv.hotcloud.space)
+- 🆓 **[Zapret2Mac](https://github.com/ProxedService/zapret2-mac)** — another free Mac app.
 
-Все проекты: [github.com/ProxedService](https://github.com/ProxedService)
+All projects: [github.com/ProxedService](https://github.com/ProxedService)

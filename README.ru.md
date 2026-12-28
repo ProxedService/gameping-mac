@@ -81,7 +81,7 @@ MIT.
 
 - ⛊ **PROXED FREEDOM** — интернет без границ: мессенджеры, видео и сайты работают как надо на телефоне, компьютере и ТВ. [Бот](https://t.me/proxed_vpn_bot) · [Сайт](https://web.hotcloud.space)
 - 🪼 **TELEGRAM PROXY** — Telegram снова открывается и работает быстро, подключение в одно нажатие. [Бот](https://t.me/proxed_service_bot) · [Сайт](https://tgpanel.hotcloud.space)
-- 🖥 **PROXED CLEAN TV** — убирает рекламу с телевизора Android TV и Google TV. [Сайт](https://cleantv.hotcloud.space)
+- 🖥 **PROXED CLEAN TV** — убирает рекламу с телевизора Android TV и Google TV. [Сайт](https://cleantv.hotcloud.space/?s=github)
 - 🆓 **[Zapret2Mac](https://github.com/ProxedService/zapret2-mac)** — ещё одна бесплатная программа для Mac.
 
 Все проекты: [github.com/ProxedService](https://github.com/ProxedService)
